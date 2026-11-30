@@ -1,0 +1,9 @@
+spring.application.name=damon
+spring.ai.anthropic.api-key=YOUR_ANTHROPIC_API_KEY_HERE
+spring.ai.anthropic.base-url=https://your-base-url-here
+spring.ai.anthropic.chat.model=claude-sonnet-4-6
+
+logging.level.org.springframework.ai.chat.client.advisor.SimpleLoggerAdvisor=DEBUG
+logging.threshold.console=DEBUG
+
+spring.ai.mcp.client.stdio.servers-configuration=classpath:/mcp/mcp-servers-config.json
